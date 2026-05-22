@@ -11,7 +11,7 @@ import SwiftUI
 struct AnimationAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(card: AppConstants.cards[0], UIState: UIStateModel())
         }
     }
 }
